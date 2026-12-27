@@ -18,8 +18,9 @@ I am a technology executive with **23+ years of experience** leading Developer E
   - **Release Intelligence:** AI-powered release control tower for auditable, human-in-the-loop go/no-go decisions.
   - **Replay Testing:** Traffic mirroring and engine replay that kept 60+ critical defects out of production.
   - **Prompt as Automation:** In-house LLM framework reducing test effort by 30-40%.
+- 🚧 **Currently building:** A Backstage-based internal developer platform with golden-path templates and self-service environments.
 - 🎓 **Education:** Post Graduate Program in Artificial Intelligence, UT Austin (McCombs), 2026.
 - 🧪 **Proofs of concept:** [ops-rag-copilot](https://github.com/saketk3k/ops-rag-copilot) (semantic runbook search), [log-intel](https://github.com/saketk3k/log-intel) (ML log clustering), [playwright-suite](https://github.com/saketk3k/playwright-suite) (UI and API tests).
-- 🚀 **Core Stack:** Kubernetes, Terraform, Helm, Crossplane, AWS, GCP, GitHub, Backstage, Python, Java.
+- 🚀 **Core Stack:** Kubernetes, Terraform, Helm, Crossplane, AWS, GCP, GitHub, Python, Java.
 - 📈 **Frameworks:** SPACE Framework, DORA Metrics, Common Way of Working.
 - 😄 **Pronouns:** He / Him
